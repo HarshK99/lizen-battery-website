@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(mkdir -p public/images public/sounds)",
+      "Bash(npm run *)",
+      "PowerShell(Get-ChildItem \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\\" -Recurse | Where-Object { -not $_.PSIsContainer } | Select-Object FullName)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\images\")",
+      "PowerShell(Move-Item -Path \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\hero_image_lizen.png\" -Destination \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\images\\\\hero_image_lizen.png\" -Force)",
+      "PowerShell(Move-Item -Path \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\logo.jpg\" -Destination \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\images\\\\logo.jpg\" -Force)",
+      "PowerShell(Move-Item -Path \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\logo_tagline.jpg\" -Destination \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\images\\\\logo_tagline.jpg\" -Force)",
+      "Bash(node scripts/create-placeholders.js)"
+    ]
+  }
+}
