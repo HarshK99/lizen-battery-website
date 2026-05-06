@@ -1,14 +1,15 @@
 'use client'
-import { motion } from 'framer-motion'
+import { motion } from 'motion/react'
+import Image from 'next/image'
 import { SectionLabel } from '@/components/ui/SectionLabel'
-import { PRODUCTS_CONTENT, PRODUCTS_PAGE_CONTENT, PRODUCT_SERIES } from '@/constants/content'
+import { PRODUCT_CATEGORIES, PRODUCTS_CONTENT, PRODUCTS_PAGE_CONTENT } from '@/constants/content'
 import { fadeUp, staggerContainer } from '@/lib/motion'
 
 export function ProductsPage() {
   return (
     <>
       {/* Page hero */}
-      <section className="pt-40 pb-20 bg-brand-black">
+      <section className="pt-40 pb-16 bg-brand-black">
         <div className="max-w-7xl mx-auto px-6">
           <motion.div
             variants={staggerContainer}
@@ -32,64 +33,61 @@ export function ProductsPage() {
         </div>
       </section>
 
-      {/* Series cards */}
-      <section className="py-16 md:py-24 bg-brand-black border-t border-brand-border/40">
+      {/* Category cards */}
+      <section className="py-12 md:py-20 bg-brand-black border-t border-brand-border/40">
         <div className="max-w-7xl mx-auto px-6">
           <motion.div
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true, margin: '-60px' }}
-            className="flex flex-col gap-6"
+            viewport={{ once: true, margin: '-40px' }}
+            className="flex flex-col gap-5"
           >
-            {PRODUCT_SERIES.map(series => (
-              <motion.div
-                key={series.id}
+            {PRODUCT_CATEGORIES.map(cat => (
+              <motion.a
+                key={cat.slug}
+                href={`/products/${cat.slug}`}
                 variants={fadeUp}
-                className="bg-brand-surface border border-brand-border/60 rounded-2xl p-6 md:p-8 hover:border-brand-green/20 transition-colors duration-300"
+                className="group grid grid-cols-1 md:grid-cols-[280px_1fr] gap-0 bg-brand-surface border border-brand-border/60 rounded-2xl overflow-hidden hover:border-brand-green/25 transition-colors duration-300"
               >
-                <div className="flex flex-col md:flex-row md:items-start gap-6 md:gap-10">
+                {/* Thumbnail */}
+                <div className="relative aspect-[4/3] md:aspect-auto bg-brand-black border-b md:border-b-0 md:border-r border-brand-border/40">
+                  <Image
+                    src={cat.images[0]}
+                    alt={cat.name}
+                    fill
+                    className="object-contain p-6"
+                    unoptimized
+                  />
+                </div>
 
-                  {/* Left — info */}
-                  <div className="flex-1 flex flex-col gap-4">
+                {/* Text */}
+                <div className="flex flex-col justify-between gap-6 p-6 md:p-8">
+                  <div className="flex flex-col gap-3">
                     <div className="flex items-center gap-3 flex-wrap">
-                      <h2 className="font-display font-bold text-2xl text-brand-text">{series.name}</h2>
-                      <span className="text-brand-green text-[10px] font-mono font-bold uppercase tracking-widest border border-brand-green/40 px-3 py-1 rounded-full">
-                        {series.badge}
-                      </span>
+                      <h2 className="font-display font-bold text-xl text-brand-text group-hover:text-brand-green transition-colors">{cat.name}</h2>
                     </div>
-                    <p className="text-brand-text-dim text-xs uppercase tracking-widest">
-                      Best for: <span className="text-brand-text-muted normal-case tracking-normal">{series.bestFor}</span>
-                    </p>
-                    <p className="text-brand-text-muted text-sm leading-relaxed max-w-lg">{series.overview}</p>
+                    <p className="text-brand-text-muted text-sm leading-relaxed max-w-xl">{cat.description}</p>
                   </div>
 
-                  {/* Right — variants table */}
-                  <div className="shrink-0 w-full md:w-auto md:min-w-[320px]">
-                    <div className="rounded-xl overflow-hidden border border-brand-border/40">
-                      {/* Table header */}
-                      <div className="grid grid-cols-[1fr_auto] bg-brand-black/60 px-4 py-2 border-b border-brand-border/40">
-                        <span className="text-brand-text-dim text-[10px] uppercase tracking-widest">Model / Capacity</span>
-                        <span className="text-brand-text-dim text-[10px] uppercase tracking-widest">MRP</span>
-                      </div>
-                      {/* Rows */}
-                      {series.variants.map((v, i) => (
-                        <div
-                          key={v.model}
-                          className={`grid grid-cols-[1fr_auto] items-center px-4 py-3 gap-4 ${i < series.variants.length - 1 ? 'border-b border-brand-border/30' : ''}`}
-                        >
-                          <div>
-                            <p className="text-brand-text text-sm font-medium">{v.capacity}</p>
-                            <p className="text-brand-text-dim text-[10px] font-mono mt-0.5">{v.model}</p>
-                          </div>
-                          <span className="text-brand-green font-mono text-sm font-bold whitespace-nowrap">{v.mrp}</span>
-                        </div>
+                  <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+                    {/* Feature chips */}
+                    <div className="flex flex-wrap gap-2">
+                      {cat.features.slice(0, 3).map(f => (
+                        <span key={f} className="text-[10px] font-mono text-brand-text-dim border border-brand-border/60 px-3 py-1 rounded-full">
+                          {f}
+                        </span>
                       ))}
                     </div>
+                    <span className="shrink-0 flex items-center gap-1.5 text-brand-green text-xs font-mono tracking-wide">
+                      View Details
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className="group-hover:translate-x-0.5 transition-transform">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                      </svg>
+                    </span>
                   </div>
-
                 </div>
-              </motion.div>
+              </motion.a>
             ))}
           </motion.div>
 

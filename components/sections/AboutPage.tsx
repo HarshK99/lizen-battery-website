@@ -35,7 +35,7 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* Stats */}
+      {/* Stats
       <section className="py-16 bg-brand-surface border-y border-brand-border/40">
         <div className="max-w-7xl mx-auto px-6">
           <motion.div
@@ -57,10 +57,10 @@ export function AboutPage() {
             ))}
           </motion.div>
         </div>
-      </section>
+      </section> */}
 
       {/* Vision & Mission */}
-      <section className="py-24 md:py-32 bg-brand-black border-b border-brand-border/40">
+      <section className="py-10 md:py-10 bg-brand-black border-b border-brand-border/40">
         <div className="max-w-7xl mx-auto px-6">
           <motion.div
             variants={staggerContainer}
@@ -102,7 +102,7 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* What We Believe */}
+      {/* What We Believe
       <section className="py-24 md:py-32 bg-brand-surface">
         <div className="max-w-7xl mx-auto px-6">
           <motion.div
@@ -135,7 +135,7 @@ export function AboutPage() {
             </div>
           </motion.div>
         </div>
-      </section>
+      </section> */}
     </>
   )
 }

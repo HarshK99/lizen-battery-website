@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#0C1419"/>
+  <rect x="0" y="0" width="800" height="500" fill="url(#grid)" opacity="0.15"/>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1A2E38" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <!-- 2U rack unit -->
+  <rect x="180" y="100" width="440" height="300" rx="12" fill="#111D24" stroke="#1A2E38" stroke-width="2"/>
+  <rect x="200" y="120" width="400" height="60" rx="6" fill="#0a1015" stroke="#1A2E38" stroke-width="1"/>
+  <!-- LCD screen -->
+  <rect x="215" y="130" width="160" height="40" rx="4" fill="#001a08" stroke="#39FF14" stroke-width="1"/>
+  <text x="295" y="148" text-anchor="middle" font-family="monospace" font-size="10" fill="#39FF14">OUTPUT: 220V</text>
+  <text x="295" y="162" text-anchor="middle" font-family="monospace" font-size="9" fill="#22C55E">BATT: 98% ▪ OK</text>
+  <!-- Indicators -->
+  <circle cx="415" cy="148" r="5" fill="#39FF14"/>
+  <circle cx="435" cy="148" r="5" fill="#39FF14" opacity="0.4"/>
+  <circle cx="455" cy="148" r="5" fill="#1A2E38"/>
+  <text x="415" y="165" text-anchor="middle" font-family="monospace" font-size="7" fill="#3D5A66">PWR</text>
+  <text x="435" y="165" text-anchor="middle" font-family="monospace" font-size="7" fill="#3D5A66">CHG</text>
+  <text x="455" y="165" text-anchor="middle" font-family="monospace" font-size="7" fill="#3D5A66">ALM</text>
+  <!-- Battery modules -->
+  <rect x="200" y="195" width="400" height="80" rx="6" fill="#0a1015" stroke="#1A2E38" stroke-width="1"/>
+  <rect x="215" y="207" width="110" height="56" rx="5" fill="#111D24" stroke="#39FF14" stroke-width="1.5"/>
+  <rect x="340" y="207" width="110" height="56" rx="5" fill="#111D24" stroke="#39FF14" stroke-width="1.5"/>
+  <rect x="465" y="207" width="110" height="56" rx="5" fill="#111D24" stroke="#1A2E38" stroke-width="1"/>
+  <text x="270" y="235" text-anchor="middle" font-family="monospace" font-size="8" fill="#39FF14">CELL A</text>
+  <text x="395" y="235" text-anchor="middle" font-family="monospace" font-size="8" fill="#39FF14">CELL B</text>
+  <text x="520" y="235" text-anchor="middle" font-family="monospace" font-size="8" fill="#3D5A66">CELL C</text>
+  <!-- Bottom detail -->
+  <text x="400" y="320" text-anchor="middle" font-family="monospace" font-size="11" fill="#3D5A66">LiZen UPS — LiFePO₄</text>
+  <text x="400" y="338" text-anchor="middle" font-family="monospace" font-size="9" fill="#3D5A66">Model 2 / 2U Rack Tower</text>
+</svg>

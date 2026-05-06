@@ -1,17 +1,11 @@
 import type { Metadata } from 'next'
-import { Prompt, JetBrains_Mono } from 'next/font/google'
+import { Prompt } from 'next/font/google'
 import './globals.css'
 
-const nunito = Prompt({
+const prompt = Prompt({
   subsets: ['latin'],
   weight: ['400', '600', '700', '800', '900'],
   variable: '--font-nunito',
-})
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '700'],
-  variable: '--font-jetbrains-mono',
 })
 
 export const metadata: Metadata = {
@@ -21,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${nunito.variable} ${jetbrainsMono.variable}`}>
+    <html lang="en" className={prompt.variable}>
       <body className="font-sans antialiased">{children}</body>
     </html>
   )

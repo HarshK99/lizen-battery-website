@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#0C1419"/>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1A2E38" stroke-width="0.5"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" fill="url(#grid)" opacity="0.15"/>
+  <ellipse cx="400" cy="280" rx="320" ry="180" fill="url(#glow)"/>
+  <!-- Battery pack body -->
+  <rect x="150" y="160" width="500" height="180" rx="16" fill="#111D24" stroke="#00D4FF" stroke-width="1.5"/>
+  <!-- Cells -->
+  <rect x="170" y="178" width="60" height="144" rx="6" fill="#0a1015" stroke="#1A2E38" stroke-width="1"/>
+  <rect x="240" y="178" width="60" height="144" rx="6" fill="#0a1015" stroke="#1A2E38" stroke-width="1"/>
+  <rect x="310" y="178" width="60" height="144" rx="6" fill="#0a1015" stroke="#1A2E38" stroke-width="1"/>
+  <rect x="380" y="178" width="60" height="144" rx="6" fill="#0a1015" stroke="#1A2E38" stroke-width="1"/>
+  <rect x="450" y="178" width="60" height="144" rx="6" fill="#0a1015" stroke="#1A2E38" stroke-width="1"/>
+  <rect x="520" y="178" width="60" height="144" rx="6" fill="#0a1015" stroke="#1A2E38" stroke-width="1"/>
+  <!-- Cell fill levels -->
+  <rect x="172" y="228" width="56" height="92" rx="4" fill="#00D4FF" opacity="0.6"/>
+  <rect x="242" y="208" width="56" height="112" rx="4" fill="#00D4FF" opacity="0.7"/>
+  <rect x="312" y="218" width="56" height="102" rx="4" fill="#00D4FF" opacity="0.65"/>
+  <rect x="382" y="198" width="56" height="122" rx="4" fill="#00D4FF" opacity="0.8"/>
+  <rect x="452" y="228" width="56" height="92" rx="4" fill="#00D4FF" opacity="0.5"/>
+  <rect x="522" y="218" width="56" height="102" rx="4" fill="#00D4FF" opacity="0.6"/>
+  <!-- Connector terminals -->
+  <rect x="630" y="210" width="40" height="20" rx="4" fill="#1A2E38" stroke="#00D4FF" stroke-width="1"/>
+  <rect x="630" y="270" width="40" height="20" rx="4" fill="#1A2E38" stroke="#3D5A66" stroke-width="1"/>
+  <text x="650" y="224" text-anchor="middle" font-family="monospace" font-size="9" fill="#00D4FF">+</text>
+  <text x="650" y="284" text-anchor="middle" font-family="monospace" font-size="9" fill="#3D5A66">–</text>
+  <!-- Label -->
+  <text x="400" y="395" text-anchor="middle" font-family="monospace" font-size="11" fill="#3D5A66">LiZen EV Battery Pack — LiFePO₄</text>
+  <text x="400" y="413" text-anchor="middle" font-family="monospace" font-size="9" fill="#3D5A66">Model 1 / 48V Series</text>
+</svg>

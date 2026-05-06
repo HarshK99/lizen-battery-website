@@ -62,10 +62,10 @@ export function Hero() {
           </div>
         </motion.div>
 
-        {/* Hero image — absolute so it doesn't push text; rises up on scroll */}
+        {/* Hero image — hidden on mobile, animates up on desktop */}
         <motion.div
           style={{ y: batteryY }}
-          className="absolute bottom-[-120px] left-1/2 -translate-x-1/2 z-20 will-change-transform"
+          className="hidden md:block absolute bottom-[-120px] left-1/2 -translate-x-1/2 z-20 will-change-transform"
         >
           <motion.div
             style={{ opacity: glowOpacity }}

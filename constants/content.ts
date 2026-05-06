@@ -53,47 +53,136 @@ export const PRODUCTS_CONTENT = {
   subtext: 'Lizen Lithium Batteries are designed to deliver high performance, long life and dependable backup across different applications.',
 }
 
-export const PRODUCTS = [
+export const PRODUCT_CATEGORIES = [
   {
-    id: 'pro-100',
-    name: 'LiZen Pro',
-    tagline: 'Ideal for home backup and solar energy storage. Reliable, fast-charging and completely maintenance-free.',
-    capacity: '100Ah',
-    image: '/images/product-pro.png',
-    highlights: [
-      'LiFePO₄ technology — safer, cleaner chemistry',
-      'Smart Battery Management System (BMS)',
-      'Fast charging support',
+    slug: 'ups-batteries',
+    name: 'UPS Batteries',
+    tagline: 'Reliable power protection for critical equipment',
+    description: 'Lizen offers cutting-edge UPS solutions powered by LiFePO₄ batteries, delivering reliable power protection for critical equipment in data centres, edge computing applications, and distributed IT setups.',
+    body: [
+      'Our UPS systems with LiFePO₄ batteries outperform traditional lead-acid alternatives, boasting a lifespan 2–3 times longer — reducing battery replacements and labour costs significantly.',
+      'The compact and lightweight design saves valuable rack space, making them the ideal choice for modern UPS installations where efficiency and uptime are non-negotiable.',
+    ],
+    features: [
+      '2–3× longer lifespan than lead-acid',
+      'Compact, lightweight and space-efficient',
+      'Ideal for data centres and edge computing',
+      'Smart BMS with real-time cell monitoring',
       'Zero maintenance design',
-      'Long service life — 4000+ cycles',
+    ],
+    images: [
+      '/images/products/ups/ups-1.svg',
+      '/images/products/ups/ups-2.svg',
+      '/images/products/ups/ups-3.svg',
     ],
   },
   {
-    id: 'industrial-200',
-    name: 'LiZen Industrial',
-    tagline: 'Built for commercial power backup and industrial & utility-scale energy demands.',
-    capacity: '200Ah',
-    image: '/images/product-industrial.png',
-    highlights: [
-      'High-current discharge for heavy loads',
-      'Rack-mountable with parallel expansion',
-      'IP65 enclosure for harsh environments',
-      'Real-time cell monitoring via cloud dashboard',
-      'Ideal for commercial & industrial use',
+    slug: 'ev-batteries',
+    name: 'EV Batteries',
+    tagline: 'High-performance batteries for electric vehicles',
+    description: 'Lizen offers LiFePO₄ and NMC batteries designed for Electric Vehicles like E-Autos, E-Scooters and E-Bikes, with customisable capacities to meet every customer requirement.',
+    body: [
+      'These batteries excel in energy density, efficiently storing significant power relative to their weight, and boast impressive longevity — multiple discharge and recharge cycles without capacity loss. Minimal maintenance requirements ensure remarkable performance in challenging Indian conditions.',
+      'Simplify EV battery management with our user-friendly mobile app. Connect via Bluetooth for easy data access and real-time cloud monitoring of battery performance from anywhere with internet access.',
+    ],
+    features: [
+      'LiFePO₄ and NMC chemistry options',
+      'Customisable capacities for E-Auto, E-Scooter and E-Bike',
+      'High energy density for extended range',
+      'Mobile app with Bluetooth and cloud monitoring',
+      'Built and tested for Indian road conditions',
+    ],
+    images: [
+      '/images/products/ev/ev-1.svg',
+      '/images/products/ev/ev-2.svg',
     ],
   },
   {
-    id: 'compact-50',
-    name: 'LiZen Compact',
-    tagline: 'Portable, lightweight and versatile. A smarter upgrade from traditional battery systems.',
-    capacity: '50Ah',
-    image: '/images/product-compact.png',
-    highlights: [
-      'Compact body — lightweight under 6 kg',
-      'Drop-in replacement for lead-acid batteries',
-      'Smart BMS with overcharge protection',
-      'Perfect for automotive, marine & small backup',
-      'Zero maintenance — install and forget',
+    slug: 'solar-batteries',
+    name: 'Solar Batteries',
+    tagline: 'Smart storage built for solar energy systems',
+    description: "Lizen's LiFePO₄ Solar Batteries are engineered to complement your solar energy system by efficiently storing excess solar power — a true game-changer in residential and commercial energy storage.",
+    body: [
+      "What sets them apart from traditional lead-acid alternatives: longer cycle life, higher round-trip efficiency, lighter weight and zero maintenance. Join the solar revolution with Lizen's cutting-edge storage solutions.",
+      'Simplify solar battery management with our user-friendly mobile app. Connect via Bluetooth for real-time data uploads to the cloud, giving you remote monitoring of battery performance from anywhere.',
+    ],
+    features: [
+      'Optimised for solar charge and discharge profiles',
+      'Higher round-trip efficiency than lead-acid',
+      'Mobile app with cloud-based monitoring',
+      'Zero maintenance required',
+      '4000+ cycle life',
+    ],
+    images: [
+      '/images/products/solar/solar-1.svg',
+      '/images/products/solar/solar-2.svg',
+      '/images/products/solar/solar-3.svg',
+    ],
+  },
+  {
+    slug: 'smart-wall-inverter',
+    name: 'Smart Wall Mounted Inverter',
+    tagline: 'Elegant wall-mounted inverter with built-in LiFePO₄ battery',
+    description: 'The Lizen Smart Wall Mounted Inverter with LiFePO₄ Battery delivers complete comfort during power outages — providing appliances the exact replication of mains supply through the latest inverter technology.',
+    body: [
+      'Its elegant wall-mounting design saves floor space while the in-built lithium battery pack ensures a clean, pure sine wave output for all sensitive appliances.',
+    ],
+    features: [
+      'Pure Sine Wave output',
+      'Automatic Battery Charge Management',
+      'Elegant wall-mounting design — saves floor space',
+      'In-built LiFePO₄ Battery Pack',
+      'LCD Display for user interface',
+      'Overload, low battery, heat and short circuit protection',
+      'Plug and Play — no complicated installation',
+      'No humming noise, eco-friendly',
+    ],
+    images: [
+      '/images/products/wall-inverter/wi-1.svg',
+      '/images/products/wall-inverter/wi-2.svg',
+    ],
+  },
+  {
+    slug: 'industrial-batteries',
+    name: 'Industrial Batteries',
+    tagline: 'High-density power for demanding industrial applications',
+    description: "Lizen's Lithium batteries boast significantly higher energy density, making them a superior choice for material handling equipment — including forklifts, mobile robots, ground support equipment and diverse industrial applications.",
+    body: [
+      'Manage your industrial battery effortlessly with our user-friendly mobile app. Connect via Bluetooth for real-time performance updates sent to the cloud — monitor your fleet from anywhere with internet access.',
+    ],
+    features: [
+      'High energy density for material handling equipment',
+      'Suitable for forklifts, mobile robots and GSE',
+      'Mobile app with Bluetooth monitoring',
+      'Cloud-based real-time performance tracking',
+      'Built for continuous, heavy-duty industrial cycles',
+    ],
+    images: [
+      '/images/products/industrial/ind-1.svg',
+      '/images/products/industrial/ind-2.svg',
+    ],
+  },
+  {
+    slug: 'home-inverter-batteries',
+    name: 'Home Inverter Batteries',
+    tagline: 'Zero-maintenance lithium backup for modern homes',
+    description: "Lizen's LiFePO₄ Home Inverter Batteries replace traditional lead-acid batteries with a smarter, longer-lasting solution — delivering clean, reliable backup power with absolutely zero maintenance.",
+    body: [
+      "With Lizen's smart Battery Management System (BMS), your home stays protected against overcharge, deep discharge and temperature fluctuations — automatically. Enjoy faster charging, longer backup hours and a battery engineered for 4000+ cycles.",
+      'Lightweight and compact, Lizen Home Inverter Batteries are compatible with all major inverter brands, making the switch from lead-acid completely simple and hassle-free.',
+    ],
+    features: [
+      'LiFePO₄ chemistry — safe, stable and long-lasting',
+      'Zero maintenance — no water topping or terminal cleaning',
+      'Fast charging with smart BMS protection',
+      'Lightweight and compact design',
+      '4000+ cycle life — outlasts lead-acid 3×',
+      'Compatible with all major inverter brands',
+    ],
+    images: [
+      '/images/products/home-inverter/hi-1.svg',
+      '/images/products/home-inverter/hi-2.svg',
+      '/images/products/home-inverter/hi-3.svg',
     ],
   },
 ]
@@ -167,6 +256,8 @@ export const COMPANY_INFO = {
   phone:        '+91 91816 51819',
   website:      'www.lizenenergy.com',
   googleReview: 'https://g.page/r/Cfgu6YL7ym8aEBM/review',
+  instagram:    'https://www.instagram.com/lizenenergy',
+  facebook:     'https://www.facebook.com/lizenenergy',
   tagline:      'Smart lithium battery solutions built for homes, businesses and future-ready power systems.',
 }
 
@@ -184,9 +275,12 @@ export const PRODUCTS_PAGE_CONTENT = {
 
 export const FOOTER_NAV = {
   products: [
-    { label: '12.8V Series — Home Backup',     href: '/products' },
-    { label: '25.6V Series — Commercial',      href: '/products' },
-    { label: '51.2V Series — Industrial',      href: '/products' },
+    { label: 'UPS Batteries',            href: '/products/ups-batteries' },
+    { label: 'EV Batteries',             href: '/products/ev-batteries' },
+    { label: 'Solar Batteries',          href: '/products/solar-batteries' },
+    { label: 'Smart Wall Inverter',      href: '/products/smart-wall-inverter' },
+    { label: 'Industrial Batteries',     href: '/products/industrial-batteries' },
+    { label: 'Home Inverter Batteries',  href: '/products/home-inverter-batteries' },
   ],
   company: [
     { label: 'Home',             href: '/' },

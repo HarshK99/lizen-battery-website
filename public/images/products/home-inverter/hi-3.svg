@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#0C1419"/>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1A2E38" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" fill="url(#grid)" opacity="0.15"/>
+  <!-- 51V series large battery -->
+  <rect x="220" y="100" width="360" height="280" rx="16" fill="#111D24" stroke="#39FF14" stroke-width="2"/>
+  <!-- Multiple cells visible -->
+  <rect x="240" y="120" width="80" height="120" rx="6" fill="#0a1015" stroke="#1A2E38" stroke-width="1"/>
+  <rect x="340" y="120" width="80" height="120" rx="6" fill="#0a1015" stroke="#1A2E38" stroke-width="1"/>
+  <rect x="440" y="120" width="80" height="120" rx="6" fill="#0a1015" stroke="#1A2E38" stroke-width="1"/>
+  <!-- Cell charge indicators -->
+  <rect x="242" y="180" width="76" height="58" rx="4" fill="#39FF14" opacity="0.5"/>
+  <rect x="342" y="165" width="76" height="73" rx="4" fill="#39FF14" opacity="0.6"/>
+  <rect x="442" y="170" width="76" height="68" rx="4" fill="#39FF14" opacity="0.55"/>
+  <text x="280" y="145" text-anchor="middle" font-family="monospace" font-size="8" fill="#3D5A66">A1</text>
+  <text x="380" y="145" text-anchor="middle" font-family="monospace" font-size="8" fill="#3D5A66">A2</text>
+  <text x="480" y="145" text-anchor="middle" font-family="monospace" font-size="8" fill="#3D5A66">A3</text>
+  <!-- BMS display -->
+  <rect x="240" y="256" width="320" height="50" rx="6" fill="#0a1015" stroke="#39FF14" stroke-width="1"/>
+  <text x="400" y="278" text-anchor="middle" font-family="monospace" font-size="10" fill="#39FF14">BMS ACTIVE — SOC 91%</text>
+  <text x="400" y="295" text-anchor="middle" font-family="monospace" font-size="7" fill="#22C55E">51.2V ▪ 200Ah ▪ 10.24kWh</text>
+  <text x="400" y="430" text-anchor="middle" font-family="monospace" font-size="11" fill="#3D5A66">LiZen Home Inverter — 51.2V 200Ah</text>
+  <text x="400" y="448" text-anchor="middle" font-family="monospace" font-size="9" fill="#3D5A66">Model 3 / High Capacity</text>
+</svg>
