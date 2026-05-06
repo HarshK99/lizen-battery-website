@@ -16,7 +16,7 @@ export function About() {
           className="max-w-3xl"
         >
           <motion.div variants={fadeUp} className="flex flex-col gap-6">
-            <SectionLabel text="About Lizen" />
+            <SectionLabel text="About Lizen Energy" />
             <h2 className="font-display font-bold text-4xl md:text-5xl text-brand-text leading-tight">
               {BRAND_INTRO.heading}<br />
               <span className="text-brand-green">{BRAND_INTRO.headingAccent}</span>

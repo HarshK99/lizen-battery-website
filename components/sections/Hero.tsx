@@ -1,11 +1,12 @@
 'use client'
 import { useRef } from 'react'
 import Image from 'next/image'
-import { motion, useScroll, useTransform } from 'framer-motion'
+import { motion, useScroll, useTransform } from 'motion/react'
 import { TypewriterText } from '@/components/ui/TypewriterText'
 import { Button } from '@/components/ui/Button'
 import { HERO_CONTENT } from '@/constants/content'
 import { fadeUp } from '@/lib/motion'
+import { GoogleGeminiEffect } from '@/components/ui/google-gemini-effect'
 
 export function Hero() {
   const heroRef = useRef<HTMLDivElement>(null)
@@ -15,39 +16,37 @@ export function Hero() {
     offset: ['start start', 'end start'],
   })
 
-  const textOpacity       = useTransform(scrollYProgress, [0, 0.32], [1, 0])
-  const textY             = useTransform(scrollYProgress, [0, 0.32], [0, -30])
+  const textOpacity       = useTransform(scrollYProgress, [0, 0.20], [1, 0])
+  const textY             = useTransform(scrollYProgress, [0, 0.20], [0, -40])
+  const textBlur          = useTransform(scrollYProgress, [0, 0.20], ['blur(0px)', 'blur(14px)'])
   const batteryY          = useTransform(scrollYProgress, [0, 0.48, 1], [0, -400, -950])
   const glowOpacity       = useTransform(scrollYProgress, [0, 0.35, 0.85], [0.6, 1, 0])
   const scrollHintOpacity = useTransform(scrollYProgress, [0, 0.12], [1, 0])
+
+  const pathLengthFirst  = useTransform(scrollYProgress, [0, 0.8], [0.2, 1.2])
+  const pathLengthSecond = useTransform(scrollYProgress, [0, 0.8], [0.15, 1.2])
+  const pathLengthThird  = useTransform(scrollYProgress, [0, 0.8], [0.1, 1.2])
+  const pathLengthFourth = useTransform(scrollYProgress, [0, 0.8], [0.05, 1.2])
+  const pathLengthFifth  = useTransform(scrollYProgress, [0, 0.8], [0, 1.2])
 
   return (
     <section ref={heroRef} className="relative h-[220vh]">
       <div className="sticky top-0 h-screen bg-brand-black overflow-hidden flex flex-col items-center justify-center px-6">
 
-        {/* Background energy lines */}
-        <svg
-          className="absolute inset-0 w-full h-full opacity-20 pointer-events-none"
-          aria-hidden
-        >
-          <path
-            d="M 0 400 Q 200 300 400 450 T 800 380"
-            stroke="#39FF14" strokeWidth="1.5" fill="none" strokeDasharray="8 6"
-            style={{ animation: 'dash 6s linear infinite' }}
+        {/* Background Gemini effect lines */}
+        <div className="absolute inset-0 pointer-events-none overflow-hidden opacity-60">
+          <GoogleGeminiEffect
+            pathLengths={[pathLengthFirst, pathLengthSecond, pathLengthThird, pathLengthFourth, pathLengthFifth]}
+            className="relative top-30 w-full h-full"
           />
-          <path
-            d="M 600 200 Q 750 350 900 250 T 1200 300"
-            stroke="#00D4FF" strokeWidth="1" fill="none" strokeDasharray="6 8"
-            style={{ animation: 'dash 8s linear infinite reverse' }}
-          />
-        </svg>
+        </div>
 
         {/* Text group — fades out on scroll */}
         <motion.div
           variants={fadeUp}
           initial="hidden"
           animate="visible"
-          style={{ opacity: textOpacity, y: textY }}
+          style={{ opacity: textOpacity, y: textY, filter: textBlur }}
           className="relative z-10 flex flex-col items-center text-center max-w-4xl"
         >
           <TypewriterText

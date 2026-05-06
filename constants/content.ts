@@ -98,14 +98,67 @@ export const PRODUCTS = [
   },
 ]
 
+export const WHY_LITHIUM_CONTENT = {
+  heading:      'Upgrade from Outdated Power',
+  headingAccent: 'to Smarter Energy',
+  conventional: 'Lead Acid Battery',
+  conventionalSub: 'Tall Tubular',
+  lizen:        'Lizen Lithium',
+  lizenSub:     'LiFePO₄ Technology',
+  differences:  [
+    'Less effort, more reliability',
+    'Faster readiness, better performance',
+    'Built for modern homes and energy needs',
+  ],
+}
+
 export const COMPARISON = [
-  { metric: 'Cycle Life',      conventional: '300 – 500 cycles',           lithium: '4000+ cycles' },
-  { metric: 'Usable Capacity', conventional: '50% depth of discharge',      lithium: '95% depth of discharge' },
-  { metric: 'Weight (100Ah)',  conventional: '~25 kg',                      lithium: 'Under 12 kg' },
-  { metric: 'Maintenance',     conventional: 'Monthly water & acid checks', lithium: 'Zero — ever' },
-  { metric: 'Charge Time',     conventional: '8 – 10 hours',                lithium: '2 – 3 hours' },
-  { metric: 'Cell Monitoring', conventional: 'None',                        lithium: 'Smart BMS + real-time alerts' },
-  { metric: 'Safety',          conventional: 'Acid leakage risk',           lithium: 'Non-hazardous LiFePO₄' },
+  { metric: 'Maintenance',    conventional: 'Requires regular water topping', lithium: 'Zero maintenance' },
+  { metric: 'Size & Weight',  conventional: 'Bulky and heavy',                lithium: 'Compact and lightweight' },
+  { metric: 'Lifespan',       conventional: 'Shorter lifespan',               lithium: 'Longer life' },
+  { metric: 'Charging Speed', conventional: 'Slow charging',                  lithium: 'Fast charging' },
+  { metric: 'Efficiency',     conventional: 'Low efficiency',                 lithium: 'High energy efficiency' },
+  { metric: 'Smart Features', conventional: 'No smart features',              lithium: 'Smart monitoring' },
+]
+
+export const PRODUCT_SERIES = [
+  {
+    id: '12v',
+    name: '12.8V Series',
+    badge: 'Home & Small Backup',
+    bestFor: 'Homes, small offices, basic backup needs',
+    overview: 'Compact and efficient lithium batteries designed for everyday power backup with zero maintenance and long life.',
+    image: '/images/product-pro.png',
+    variants: [
+      { model: 'LEA1280100', capacity: '12.8V 100Ah', mrp: '₹32,990' },
+      { model: 'LEA1280150', capacity: '12.8V 150Ah', mrp: '₹49,990' },
+      { model: 'LEA1280200', capacity: '12.8V 200Ah', mrp: '₹63,990' },
+    ],
+  },
+  {
+    id: '25v',
+    name: '25.6V Series',
+    badge: 'Commercial & Solar',
+    bestFor: 'Shops, offices, solar systems',
+    overview: 'Designed for higher load requirements with improved efficiency and reliable performance for commercial and solar setups.',
+    image: '/images/product-industrial.png',
+    variants: [
+      { model: 'LEA2560100', capacity: '25.6V 100Ah', mrp: '₹63,990' },
+      { model: 'LEA2560200', capacity: '25.6V 200Ah', mrp: '₹1,08,990' },
+    ],
+  },
+  {
+    id: '51v',
+    name: '51.2V Series',
+    badge: 'High Load & Industrial',
+    bestFor: 'Industrial usage, large systems, advanced solar setups',
+    overview: 'High-capacity lithium batteries built for demanding applications with maximum efficiency and long lifecycle performance.',
+    image: '/images/product-compact.png',
+    variants: [
+      { model: 'LEA5120100',  capacity: '51.2V 100Ah', mrp: '₹1,21,990' },
+      { model: 'LEA5120100i', capacity: '51.2V 100Ah (i)', mrp: '₹1,31,990' },
+    ],
+  },
 ]
 
 export const COMPANY_INFO = {
@@ -131,9 +184,9 @@ export const PRODUCTS_PAGE_CONTENT = {
 
 export const FOOTER_NAV = {
   products: [
-    { label: 'LiZen Pro 100Ah',        href: '/products' },
-    { label: 'LiZen Industrial 200Ah', href: '/products' },
-    { label: 'LiZen Compact 50Ah',     href: '/products' },
+    { label: '12.8V Series — Home Backup',     href: '/products' },
+    { label: '25.6V Series — Commercial',      href: '/products' },
+    { label: '51.2V Series — Industrial',      href: '/products' },
   ],
   company: [
     { label: 'Home',             href: '/' },

@@ -1,9 +1,8 @@
 import type { Metadata } from 'next'
-import { Nunito, JetBrains_Mono } from 'next/font/google'
+import { Prompt, JetBrains_Mono } from 'next/font/google'
 import './globals.css'
 
-// ← Change this one font to update ALL text on the site
-const nunito = Nunito({
+const nunito = Prompt({
   subsets: ['latin'],
   weight: ['400', '600', '700', '800', '900'],
   variable: '--font-nunito',

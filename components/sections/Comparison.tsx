@@ -1,136 +1,102 @@
 'use client'
-import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { SectionLabel } from '@/components/ui/SectionLabel'
-import { COMPARISON } from '@/constants/content'
+import { COMPARISON, WHY_LITHIUM_CONTENT } from '@/constants/content'
 import { fadeUp, staggerContainer } from '@/lib/motion'
 
 export function Comparison() {
+  const wl = WHY_LITHIUM_CONTENT
+
   return (
-    <section id="why-lithium" className="py-24 md:py-32 bg-brand-black border-t border-brand-border/40">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="why-lithium" className="py-20 md:py-28 bg-brand-black border-t border-brand-border/40">
+      <div className="max-w-5xl mx-auto px-6">
 
-        {/* Section header */}
-        <motion.div
-          variants={fadeUp}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: '-80px' }}
-          className="flex flex-col gap-4 mb-16"
-        >
-          <SectionLabel text="Why Lithium" />
-          <h2 className="font-display font-bold text-4xl md:text-5xl text-brand-text">
-            The Difference Is Clear
-          </h2>
-          <p className="text-brand-text-muted text-base max-w-xl leading-relaxed">
-            Side by side, the numbers tell the whole story. LiFePO₄ lithium isn't an upgrade — it's a different category.
-          </p>
-        </motion.div>
-
-        {/* Comparison layout */}
+        {/* Header */}
         <motion.div
           variants={staggerContainer}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: '-80px' }}
-          className="grid grid-cols-1 md:grid-cols-[1fr_72px_1fr] md:items-center gap-6 md:gap-0"
+          className="flex flex-col gap-4 mb-10"
         >
-
-          {/* ── Conventional Battery card ── */}
-          <motion.div
-            variants={fadeUp}
-            className="bg-brand-surface border border-brand-border rounded-2xl overflow-hidden"
-          >
-            {/* Image */}
-            <div className="relative h-48 bg-brand-black/60 border-b border-brand-border overflow-hidden">
-              <Image
-                src="/images/battery-conventional.png"
-                alt="Conventional Lead-Acid Battery"
-                fill
-                className="object-cover opacity-60"
-              />
-            </div>
-
-            {/* Card title */}
-            <div className="px-8 py-5 border-b border-brand-border/50">
-              <h3 className="font-display font-bold text-lg text-brand-text-muted">
-                Conventional Battery
-              </h3>
-              <p className="text-brand-text-dim text-xs mt-0.5 tracking-wide">Lead-Acid / VRLA</p>
-            </div>
-
-            {/* Metric rows */}
-            <ul className="divide-y divide-brand-border/30">
-              {COMPARISON.map(item => (
-                <li key={item.metric} className="flex items-start gap-3 px-8 py-4">
-                  <span className="text-red-400/50 text-base leading-none mt-0.5 shrink-0">✗</span>
-                  <div>
-                    <p className="text-brand-text-dim text-[10px] uppercase tracking-widest mb-0.5">
-                      {item.metric}
-                    </p>
-                    <p className="text-brand-text-muted text-sm">{item.conventional}</p>
-                  </div>
-                </li>
-              ))}
-            </ul>
+          <motion.div variants={fadeUp}>
+            <SectionLabel text="Why Lithium" />
           </motion.div>
-
-          {/* ── VS divider ── */}
-          <motion.div
-            variants={fadeUp}
-            className="flex md:flex-col items-center justify-center gap-3"
-          >
-            <div className="h-px w-16 md:hidden bg-brand-border/40" />
-            <span className="font-display font-black text-brand-text-dim text-sm tracking-[0.25em]">VS</span>
-            <div className="h-px w-16 md:hidden bg-brand-border/40" />
-          </motion.div>
-
-          {/* ── LiZen Lithium card ── */}
-          <motion.div
-            variants={fadeUp}
-            className="relative bg-brand-surface border border-brand-green/40 rounded-2xl overflow-hidden shadow-[0_0_60px_rgba(57,255,20,0.08)]"
-          >
-            {/* BEST CHOICE badge */}
-            <span className="absolute top-4 right-4 z-10 bg-brand-green text-brand-black text-[10px] font-mono font-bold px-3 py-1 rounded-full tracking-widest">
-              BEST CHOICE
-            </span>
-
-            {/* Image — glowing */}
-            <div className="relative h-48 bg-brand-black/60 border-b border-brand-green/20 overflow-hidden">
-              <div className="absolute inset-0 battery-glow opacity-50 z-10 pointer-events-none" />
-              <Image
-                src="/images/battery-lithium.png"
-                alt="LiZen Lithium LiFePO4 Battery"
-                fill
-                className="object-cover"
-              />
-            </div>
-
-            {/* Card title */}
-            <div className="px-8 py-5 border-b border-brand-green/20">
-              <h3 className="font-display font-bold text-lg text-brand-green">
-                LiZen Lithium
-              </h3>
-              <p className="text-brand-green-dim text-xs mt-0.5 tracking-wide">LiFePO₄ Technology</p>
-            </div>
-
-            {/* Metric rows */}
-            <ul className="divide-y divide-brand-green/10">
-              {COMPARISON.map(item => (
-                <li key={item.metric} className="flex items-start gap-3 px-8 py-4">
-                  <span className="text-brand-green text-base leading-none mt-0.5 shrink-0">✓</span>
-                  <div>
-                    <p className="text-brand-text-dim text-[10px] uppercase tracking-widest mb-0.5">
-                      {item.metric}
-                    </p>
-                    <p className="text-brand-text text-sm font-medium">{item.lithium}</p>
-                  </div>
-                </li>
-              ))}
-            </ul>
-          </motion.div>
-
+          <motion.h2 variants={fadeUp} className="font-display font-bold text-4xl md:text-5xl text-brand-text">
+            {wl.heading}{' '}
+            <span className="text-brand-green">{wl.headingAccent}</span>
+          </motion.h2>
         </motion.div>
+
+        {/* Column headers */}
+        <motion.div
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: '-60px' }}
+          className="grid grid-cols-[1fr_1fr_1fr] mb-0"
+        >
+          <div className="px-4 py-3" />
+          <div className="px-4 py-3 bg-brand-surface border border-brand-border/50 border-b-0 rounded-tl-xl text-center">
+            <p className="text-brand-text-muted text-xs font-medium">{wl.conventional}</p>
+            <p className="text-brand-text-dim text-[10px] uppercase tracking-widest mt-0.5">{wl.conventionalSub}</p>
+          </div>
+          <div className="px-4 py-3 bg-brand-green/5 border border-brand-green/25 border-b-0 rounded-tr-xl text-center">
+            <p className="text-brand-green text-xs font-medium">{wl.lizen}</p>
+            <p className="text-brand-green-dim text-[10px] uppercase tracking-widest mt-0.5">{wl.lizenSub}</p>
+          </div>
+        </motion.div>
+
+        {/* Comparison rows */}
+        <motion.div
+          variants={staggerContainer}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: '-60px' }}
+        >
+          {COMPARISON.map((item, i) => {
+            const isLast = i === COMPARISON.length - 1
+            return (
+              <motion.div
+                key={item.metric}
+                variants={fadeUp}
+                className="grid grid-cols-[1fr_1fr_1fr]"
+              >
+                <div className={`px-4 py-3 border border-brand-border/30 border-r-0 bg-brand-black flex items-center ${isLast ? 'rounded-bl-xl' : ''}`}>
+                  <span className="text-brand-text-dim text-xs uppercase tracking-wider">{item.metric}</span>
+                </div>
+                <div className="px-4 py-3 border border-brand-border/40 bg-brand-surface/40 flex items-center gap-2">
+                  <span className="text-red-400/60 text-sm shrink-0">✗</span>
+                  <span className="text-brand-text-muted text-sm">{item.conventional}</span>
+                </div>
+                <div className={`px-4 py-3 border border-brand-green/20 bg-brand-green/5 flex items-center gap-2 ${isLast ? 'rounded-br-xl' : ''}`}>
+                  <span className="text-brand-green text-sm shrink-0">✓</span>
+                  <span className="text-brand-text text-sm font-medium">{item.lithium}</span>
+                </div>
+              </motion.div>
+            )
+          })}
+        </motion.div>
+
+        {/* Bottom pills */}
+        <motion.div
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: '-40px' }}
+          className="mt-8 flex flex-wrap gap-3"
+        >
+          {wl.differences.map(d => (
+            <div
+              key={d}
+              className="flex items-center gap-2 bg-brand-surface border border-brand-border/40 rounded-full px-4 py-2"
+            >
+              <span className="w-1.5 h-1.5 rounded-full bg-brand-green shrink-0" />
+              <span className="text-brand-text-muted text-sm">{d}</span>
+            </div>
+          ))}
+        </motion.div>
+
       </div>
     </section>
   )

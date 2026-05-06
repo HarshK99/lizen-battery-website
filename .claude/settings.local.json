@@ -9,7 +9,11 @@
       "PowerShell(Move-Item -Path \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\hero_image_lizen.png\" -Destination \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\images\\\\hero_image_lizen.png\" -Force)",
       "PowerShell(Move-Item -Path \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\logo.jpg\" -Destination \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\images\\\\logo.jpg\" -Force)",
       "PowerShell(Move-Item -Path \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\logo_tagline.jpg\" -Destination \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\public\\\\images\\\\logo_tagline.jpg\" -Force)",
-      "Bash(node scripts/create-placeholders.js)"
+      "Bash(node scripts/create-placeholders.js)",
+      "Bash(npx shadcn@latest add @aceternity/google-gemini-effect)",
+      "Bash(node -e \"require\\('motion/react'\\); console.log\\('motion/react ok'\\)\")",
+      "Bash(node -e \"require\\('framer-motion'\\); console.log\\('framer-motion ok'\\)\")",
+      "Bash(npx tsc *)"
     ]
   }
 }
