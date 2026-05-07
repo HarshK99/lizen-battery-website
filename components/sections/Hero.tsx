@@ -71,28 +71,17 @@ export function Hero() {
             style={{ opacity: glowOpacity }}
             className="absolute inset-0 scale-150 battery-glow pointer-events-none"
           />
-          <Image
+          {/* <Image
             src="/images/hero_image_lizen.png"
             alt="LiZen Energy Battery"
             width={800}
             height={600}
             className="relative z-10 w-full max-w-[520px] h-auto object-contain drop-shadow-[0_0_40px_rgba(57,255,20,0.25)]"
             priority
-          />
+          /> */}
         </motion.div>
 
-        {/* Scroll hint */}
-        <motion.div
-          animate={{ y: [0, 8, 0] }}
-          transition={{ duration: 1.5, repeat: Infinity, ease: 'easeInOut' }}
-          style={{ opacity: scrollHintOpacity }}
-          className="absolute bottom-8 text-brand-text-dim text-xs tracking-widest flex flex-col items-center gap-2"
-        >
-          <span>SCROLL</span>
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <path d="M8 3v10M3 9l5 5 5-5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-          </svg>
-        </motion.div>
+        
       </div>
     </section>
   )

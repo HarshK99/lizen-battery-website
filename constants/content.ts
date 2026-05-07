@@ -71,9 +71,8 @@ export const PRODUCT_CATEGORIES = [
       'Zero maintenance design',
     ],
     images: [
-      '/images/products/ups/ups-1.svg',
-      '/images/products/ups/ups-2.svg',
-      '/images/products/ups/ups-3.svg',
+      '/images/products/ups/ups-1.png',
+      '/images/products/ups/ups-2.png'
     ],
   },
   {
@@ -93,8 +92,9 @@ export const PRODUCT_CATEGORIES = [
       'Built and tested for Indian road conditions',
     ],
     images: [
-      '/images/products/ev/ev-1.svg',
-      '/images/products/ev/ev-2.svg',
+      '/images/products/ev/ev-1.png',
+      '/images/products/ev/ev-2.png',
+      '/images/products/ev/ev-3.png',
     ],
   },
   {
@@ -114,9 +114,9 @@ export const PRODUCT_CATEGORIES = [
       '4000+ cycle life',
     ],
     images: [
-      '/images/products/solar/solar-1.svg',
-      '/images/products/solar/solar-2.svg',
-      '/images/products/solar/solar-3.svg',
+      '/images/products/solar/solar-1.png',
+      '/images/products/solar/solar-2.png',
+      '/images/products/solar/solar-3.png',
     ],
   },
   {
@@ -138,8 +138,11 @@ export const PRODUCT_CATEGORIES = [
       'No humming noise, eco-friendly',
     ],
     images: [
-      '/images/products/wall-inverter/wi-1.svg',
-      '/images/products/wall-inverter/wi-2.svg',
+      '/images/products/wall-inverter/wall-1.png',
+      '/images/products/wall-inverter/wall-2.png',
+      '/images/products/wall-inverter/wall-3.png',
+      '/images/products/wall-inverter/wall-4.png',
+      '/images/products/wall-inverter/wall-5.png'
     ],
   },
   {
@@ -158,8 +161,8 @@ export const PRODUCT_CATEGORIES = [
       'Built for continuous, heavy-duty industrial cycles',
     ],
     images: [
-      '/images/products/industrial/ind-1.svg',
-      '/images/products/industrial/ind-2.svg',
+      '/images/products/industrial/industrial-1.png',
+      '/images/products/industrial/industrial-2.png',
     ],
   },
   {
@@ -180,9 +183,8 @@ export const PRODUCT_CATEGORIES = [
       'Compatible with all major inverter brands',
     ],
     images: [
-      '/images/products/home-inverter/hi-1.svg',
-      '/images/products/home-inverter/hi-2.svg',
-      '/images/products/home-inverter/hi-3.svg',
+      '/images/products/home-inverter/hi-1.png',
+      '/images/products/home-inverter/hi-2.png'
     ],
   },
 ]

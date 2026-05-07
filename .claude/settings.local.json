@@ -14,7 +14,12 @@
       "Bash(node -e \"require\\('motion/react'\\); console.log\\('motion/react ok'\\)\")",
       "Bash(node -e \"require\\('framer-motion'\\); console.log\\('framer-motion ok'\\)\")",
       "Bash(npx tsc *)",
-      "Bash(mkdir \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\app\\\\products\\\\[slug]\" 2>&1 || true)"
+      "Bash(mkdir \"d:\\\\FounderMode\\\\Apps\\\\lizen-website\\\\app\\\\products\\\\[slug]\" 2>&1 || true)",
+      "Bash(node -e \"require\\('ftp-deploy'\\); console.log\\('ftp-deploy OK'\\)\")",
+      "Bash(node scripts/deploy.mjs)",
+      "Bash(Test-Path \"d:\\\\FounderMode\\\\packages_personal\\\\deploy-package\")",
+      "Bash(node -e \"require\\('ftp-deploy-static'\\).deployFromEnv\\(\\)\")",
+      "Bash(node -e \"require\\('basic-ftp'\\); console.log\\('ok'\\)\")"
     ],
     "additionalDirectories": [
       "d:\\FounderMode\\Apps\\lizen-website\\app\\products"
